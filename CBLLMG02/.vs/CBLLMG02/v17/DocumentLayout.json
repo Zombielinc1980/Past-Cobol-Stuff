@@ -1,0 +1,111 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tinke\\source\\repos\\CBLLMG02\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BD6C22DD-10F5-4D05-B0E2-6C6C01BD6FA1}|CBLLMG02\\CBLLMG02.cblproj|c:\\users\\tinke\\source\\repos\\cbllmg02\\cbllmg02\\cbllmg02.cbl||{8B32D3C3-DE93-4189-A718-190E63FEED23}",
+      "RelativeMoniker": "D:0:0:{BD6C22DD-10F5-4D05-B0E2-6C6C01BD6FA1}|CBLLMG02\\CBLLMG02.cblproj|solutionrelative:cbllmg02\\cbllmg02.cbl||{8B32D3C3-DE93-4189-A718-190E63FEED23}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD6C22DD-10F5-4D05-B0E2-6C6C01BD6FA1}|CBLLMG02\\CBLLMG02.cblproj|C:\\Users\\tinke\\source\\repos\\CBLLMG02\\cbllmg02\\tranin.cpy||{8B32D3C3-DE93-4189-A718-190E63FEED23}",
+      "RelativeMoniker": "D:0:0:{BD6C22DD-10F5-4D05-B0E2-6C6C01BD6FA1}|CBLLMG02\\CBLLMG02.cblproj|solutionrelative:cbllmg02\\tranin.cpy||{8B32D3C3-DE93-4189-A718-190E63FEED23}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD6C22DD-10F5-4D05-B0E2-6C6C01BD6FA1}|CBLLMG02\\CBLLMG02.cblproj|C:\\Users\\tinke\\source\\repos\\CBLLMG02\\cbllmg02\\valout.cpy||{8B32D3C3-DE93-4189-A718-190E63FEED23}",
+      "RelativeMoniker": "D:0:0:{BD6C22DD-10F5-4D05-B0E2-6C6C01BD6FA1}|CBLLMG02\\CBLLMG02.cblproj|solutionrelative:cbllmg02\\valout.cpy||{8B32D3C3-DE93-4189-A718-190E63FEED23}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD6C22DD-10F5-4D05-B0E2-6C6C01BD6FA1}|CBLLMG02\\CBLLMG02.cblproj|C:\\Users\\tinke\\source\\repos\\CBLLMG02\\cbllmg02\\error.cpy||{8B32D3C3-DE93-4189-A718-190E63FEED23}",
+      "RelativeMoniker": "D:0:0:{BD6C22DD-10F5-4D05-B0E2-6C6C01BD6FA1}|CBLLMG02\\CBLLMG02.cblproj|solutionrelative:cbllmg02\\error.cpy||{8B32D3C3-DE93-4189-A718-190E63FEED23}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|CBLLMG02||{04B8AB82-A572-4FEF-95CE-5222444B6B64}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD6C22DD-10F5-4D05-B0E2-6C6C01BD6FA1}|CBLLMG02\\CBLLMG02.cblproj|c:\\users\\tinke\\source\\repos\\cbllmg02\\cbllmg02\\cbllmg02.cblproj||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|13ed21e5-d745-4a18-9868-a5424d51f2f8",
+      "RelativeMoniker": "D:0:0:{BD6C22DD-10F5-4D05-B0E2-6C6C01BD6FA1}|CBLLMG02\\CBLLMG02.cblproj|solutionrelative:cbllmg02\\cbllmg02.cblproj||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|13ed21e5-d745-4a18-9868-a5424d51f2f8"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ERROR.cpy",
+              "DocumentMoniker": "C:\\Users\\tinke\\source\\repos\\CBLLMG02\\CBLLMG02\\ERROR.cpy",
+              "RelativeDocumentMoniker": "CBLLMG02\\ERROR.cpy",
+              "ToolTip": "C:\\Users\\tinke\\source\\repos\\CBLLMG02\\CBLLMG02\\ERROR.cpy",
+              "RelativeToolTip": "CBLLMG02\\ERROR.cpy",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJxSURBVDhP7ZO9TxphHMe/x/kc9BAjtIteQsghGiuohMSmLkonB0y62ASTdmoc6sLQpCZl6j/QyVYSuzSNLgy2gcShcWDANHEhvlBgIHdYK5ewXB6ulBPpxOUgfbEvYz/Jb/i9ffJ7hgcwEY1G71NKL38RX1Kp1I55z6DdbveZc0opDg4OkEwm0Ww2zS2D4eFh4vP5bu/u7r5bWVlZlWW5YjQZhmEBIBaLPV5aWorOz8/f8Xq9Is/z8Hg8EEURoijC7XaDYRiUy2Wcnp4yuq7bBEEQAoHADUVRPp2dnX3uOFkAiMfjz8fGxu42Gg2xVquBZVkQQozgOA5WqxVOpxOapkGSJIuqqtzs7Ox4f3//paqqSkfaBwCKoiCbzWJ/f9\u002B43gzHcfD7/VhcXITL6cLO2x0cHR0xAK5FIpGHg4ODvKIoz2RZrlh6l79Hs9lELpdDKpXCResC4XAYrVYLh4eHSKfTNrfbfS\u002BRSKyjc2EHu92OEe8IIpEICCFGXVVVbL7aRKFQgK7rmJqcQvxpHBuJDZRKJWZ0dNQ\u002BMTFxHQC6LiSEwOl0we8PYHJyyojx8ZsghIBSCkmSUCwW0fjaQDAYBM/z0DTN0jnuSk/mOA7T00HMzNzCgGMAxyfH2NvbQygUgiAIXbNXEjocDqw\u002BWsXakzXMzc2BUop8Pg\u002BPxwOXy9U1eyXh7/Bf\u002BPf8c2HXT6nX68h/PMGLl\u002BtgLay5ZSDJUle\u002BsLAAlmVBKQV6hbquo1qtolqtmss/5fz8/H2xWCxUKhUJHaHVasXQ0BB8Pl/v/A\u002Bx2WwghGB7e/vN1tbW665mJpP5oGla\u002B09ieXn5gdn1DZ/aMT8q2NEDAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-03-08T23:37:04.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VALOUT.cpy",
+              "DocumentMoniker": "C:\\Users\\tinke\\source\\repos\\CBLLMG02\\CBLLMG02\\VALOUT.cpy",
+              "RelativeDocumentMoniker": "CBLLMG02\\VALOUT.cpy",
+              "ToolTip": "C:\\Users\\tinke\\source\\repos\\CBLLMG02\\CBLLMG02\\VALOUT.cpy",
+              "RelativeToolTip": "CBLLMG02\\VALOUT.cpy",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJxSURBVDhP7ZO9TxphHMe/x/kc9BAjtIteQsghGiuohMSmLkonB0y62ASTdmoc6sLQpCZl6j/QyVYSuzSNLgy2gcShcWDANHEhvlBgIHdYK5ewXB6ulBPpxOUgfbEvYz/Jb/i9ffJ7hgcwEY1G71NKL38RX1Kp1I55z6DdbveZc0opDg4OkEwm0Ww2zS2D4eFh4vP5bu/u7r5bWVlZlWW5YjQZhmEBIBaLPV5aWorOz8/f8Xq9Is/z8Hg8EEURoijC7XaDYRiUy2Wcnp4yuq7bBEEQAoHADUVRPp2dnX3uOFkAiMfjz8fGxu42Gg2xVquBZVkQQozgOA5WqxVOpxOapkGSJIuqqtzs7Ox4f3//paqqSkfaBwCKoiCbzWJ/f9\u002B43gzHcfD7/VhcXITL6cLO2x0cHR0xAK5FIpGHg4ODvKIoz2RZrlh6l79Hs9lELpdDKpXCResC4XAYrVYLh4eHSKfTNrfbfS\u002BRSKyjc2EHu92OEe8IIpEICCFGXVVVbL7aRKFQgK7rmJqcQvxpHBuJDZRKJWZ0dNQ\u002BMTFxHQC6LiSEwOl0we8PYHJyyojx8ZsghIBSCkmSUCwW0fjaQDAYBM/z0DTN0jnuSk/mOA7T00HMzNzCgGMAxyfH2NvbQygUgiAIXbNXEjocDqw\u002BWsXakzXMzc2BUop8Pg\u002BPxwOXy9U1eyXh7/Bf\u002BPf8c2HXT6nX68h/PMGLl\u002BtgLay5ZSDJUle\u002BsLAAlmVBKQV6hbquo1qtolqtmss/5fz8/H2xWCxUKhUJHaHVasXQ0BB8Pl/v/A\u002Bx2WwghGB7e/vN1tbW665mJpP5oGla\u002B09ieXn5gdn1DZ/aMT8q2NEDAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-03-08T23:36:54.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TRANIN.cpy",
+              "DocumentMoniker": "C:\\Users\\tinke\\source\\repos\\CBLLMG02\\CBLLMG02\\TRANIN.cpy",
+              "RelativeDocumentMoniker": "CBLLMG02\\TRANIN.cpy",
+              "ToolTip": "C:\\Users\\tinke\\source\\repos\\CBLLMG02\\CBLLMG02\\TRANIN.cpy",
+              "RelativeToolTip": "CBLLMG02\\TRANIN.cpy",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAzAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJxSURBVDhP7ZO9TxphHMe/x/kc9BAjtIteQsghGiuohMSmLkonB0y62ASTdmoc6sLQpCZl6j/QyVYSuzSNLgy2gcShcWDANHEhvlBgIHdYK5ewXB6ulBPpxOUgfbEvYz/Jb/i9ffJ7hgcwEY1G71NKL38RX1Kp1I55z6DdbveZc0opDg4OkEwm0Ww2zS2D4eFh4vP5bu/u7r5bWVlZlWW5YjQZhmEBIBaLPV5aWorOz8/f8Xq9Is/z8Hg8EEURoijC7XaDYRiUy2Wcnp4yuq7bBEEQAoHADUVRPp2dnX3uOFkAiMfjz8fGxu42Gg2xVquBZVkQQozgOA5WqxVOpxOapkGSJIuqqtzs7Ox4f3//paqqSkfaBwCKoiCbzWJ/f9\u002B43gzHcfD7/VhcXITL6cLO2x0cHR0xAK5FIpGHg4ODvKIoz2RZrlh6l79Hs9lELpdDKpXCResC4XAYrVYLh4eHSKfTNrfbfS\u002BRSKyjc2EHu92OEe8IIpEICCFGXVVVbL7aRKFQgK7rmJqcQvxpHBuJDZRKJWZ0dNQ\u002BMTFxHQC6LiSEwOl0we8PYHJyyojx8ZsghIBSCkmSUCwW0fjaQDAYBM/z0DTN0jnuSk/mOA7T00HMzNzCgGMAxyfH2NvbQygUgiAIXbNXEjocDqw\u002BWsXakzXMzc2BUop8Pg\u002BPxwOXy9U1eyXh7/Bf\u002BPf8c2HXT6nX68h/PMGLl\u002BtgLay5ZSDJUle\u002BsLAAlmVBKQV6hbquo1qtolqtmss/5fz8/H2xWCxUKhUJHaHVasXQ0BB8Pl/v/A\u002Bx2WwghGB7e/vN1tbW665mJpP5oGla\u002B09ieXn5gdn1DZ/aMT8q2NEDAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-03-08T23:36:41.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CBLLMG02.cbl",
+              "DocumentMoniker": "C:\\Users\\tinke\\source\\repos\\CBLLMG02\\CBLLMG02\\CBLLMG02.cbl",
+              "RelativeDocumentMoniker": "CBLLMG02\\CBLLMG02.cbl",
+              "ToolTip": "C:\\Users\\tinke\\source\\repos\\CBLLMG02\\CBLLMG02\\CBLLMG02.cbl",
+              "RelativeToolTip": "CBLLMG02\\CBLLMG02.cbl",
+              "ViewState": "AgIAAHoBAAAAAAAAAAAawHoBAAASAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD2SURBVDhPtZQxbsJAFESHVEgp0rlIuUf5bY5Aa9HSp07FEeg5Aq1PwhVSoCCkEHsnxbKLGa9tkjhPGmm1Ozv\u002B6y99YEpIzgDAzKhnOaqqmuleFjPj57keVFmWvOfDD7rxV1Jg7YnaEyRAttdBzjk452Bmg5V2KmxINBd7WAcVRZFCY7DeTZgZD8evu/RxCuoL7FQYeXo7ZuU94L26r/QG/pZOU8YY86XAxhONZ3ra\u002B\u002BvjjdTXR6vCoEi8qAHqU1Kg/ux4UQPUp/xfU/Rpz\u002BvTjfarOfarecentAKDxhjzpfG12e70bJDl4iU7zn40D5Vc4ORNmZxvEjUA\u002BrAiy3YAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-03-08T22:32:35.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CBLLMG02",
+              "DocumentMoniker": "C:\\Users\\tinke\\source\\repos\\CBLLMG02\\CBLLMG02\\CBLLMG02.cblproj",
+              "RelativeDocumentMoniker": "CBLLMG02\\CBLLMG02.cblproj",
+              "ToolTip": "C:\\Users\\tinke\\source\\repos\\CBLLMG02\\CBLLMG02\\CBLLMG02.cblproj",
+              "RelativeToolTip": "CBLLMG02\\CBLLMG02.cblproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-21T03:42:52.259Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

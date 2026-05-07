@@ -1,0 +1,297 @@
+<LicenseList><APLicense>
+    <licenseVersion>1.0</licenseVersion>
+    <licenseID>8838dbe1-85c9-4b14-8a08-8494369849cc</licenseID>
+    <keyID>26e54ea1e6a5e48f3b83a9ca2531fc62fe8a4d61~f211abdfd4a9ef7f3e3143fe540cff378d8fd116</keyID>
+    <productInfo>QttJ+3urVXwO2ryXibKttf7fXU9dv9mCAbW0cqF2ei5MgxA3gYHB9LUnnL7MeGwW</productInfo>
+    <ltu>44</ltu>
+    <creation>03/09/2025T12:12:45+0000</creation>
+    <activation>03/09/2025T12:12:45+0000</activation>
+    <expiration type="date">11/09/2026T00:00:00+0000</expiration>
+    <capacity uom="Named User">44</capacity>
+    <validity>temporary</validity>
+    <origin>
+        <system>Rocket Software APSC</system>
+        <user>Rocket Software Inc.</user>
+        <orderID>162640</orderID>
+    </origin>
+    <constraints>
+        <lockList>
+            <lock type="ipAddress">*.*.*.*</lock>
+        </lockList>
+    </constraints>
+    <attributeList>
+        <attribute>
+            <name>Billed Customer</name>
+            <valueList>
+                <value>Indian Hills Community Co:</value>
+            </valueList>
+        </attribute>
+        <attribute>
+            <name>End Customer</name>
+            <valueList>
+                <value>Indian Hills Community Co:</value>
+            </valueList>
+        </attribute>
+        <attribute>
+            <name>Environment Type</name>
+            <valueList>
+                <value>Named User</value>
+            </valueList>
+        </attribute>
+        <attribute>
+            <name>License Group</name>
+            <valueList>
+                <value>Visual-COBOL-Visual-Studio-Named-User</value>
+            </valueList>
+        </attribute>
+        <attribute>
+            <name>License Type</name>
+            <valueList>
+                <value>Named User</value>
+            </valueList>
+        </attribute>
+        <attribute>
+            <name>Ordered Product</name>
+            <valueList>
+                <value>Rocket Micro Focus COBOL Academic Program Subscription License</value>
+            </valueList>
+        </attribute>
+        <attribute>
+            <name>Product Code</name>
+            <valueList>
+                <value>SKU = AMC-MCCL-LT-100 | Version = 10.0.0 | UOM = Named User</value>
+            </valueList>
+        </attribute>
+        <attribute>
+            <name>Serial Number</name>
+            <valueList>
+                <value>670000120987</value>
+            </valueList>
+        </attribute>
+    </attributeList>
+    <description> SolarManagedChecker</description>
+    <signature>cgzvpMzv5MMFZUs5yrk2p/0LR8E2tM3N7F9Y6It3qVOXmjKAPJ0fgNL6ghFTWrQ98kHhaBEPKxWu8tqa2iim5FiQV+24w7Rc2EhEB+Jx0CgpUhPksQqbe9Lba/Q7VhOS0c46OMZ/qVCm7rdoPrRJxucA+0s4y2OAxEh1bMQhBrtUOZQK5BviS1dE/d399ewkGj/wH426B2Nc+KWOHAiARdIfyneUHJxuHhyd4iT3YnTiWYUsMtMX4Hvyk++AnU7P0souQE4QC5Fzd6MlW6I7J4e+ZvbAHraSBREyiZ01ncvVk7tc3vjKVIxCmlJiJTdzC06OWJPk7tciiTlVdl6sEw==</signature>
+</APLicense>
+<APLicense>
+    <licenseVersion>1.0</licenseVersion>
+    <licenseID>9765cadd-86ec-4463-b023-6b2f74d0912a</licenseID>
+    <keyID>26e54ea1e6a5e48f3b83a9ca2531fc62fe8a4d61~f211abdfd4a9ef7f3e3143fe540cff378d8fd116</keyID>
+    <productInfo>sJhm9eoKrHXK8zq3dJ+Pyj10rGm1ZKJfBzi/5RrdwVJTKKncQBNvMC7XAlrvvORk</productInfo>
+    <ltu>44</ltu>
+    <creation>03/09/2025T12:12:46+0000</creation>
+    <activation>03/09/2025T12:12:46+0000</activation>
+    <expiration type="date">11/09/2026T00:00:00+0000</expiration>
+    <capacity uom="Named User">44</capacity>
+    <validity>temporary</validity>
+    <origin>
+        <system>Rocket Software APSC</system>
+        <user>Rocket Software Inc.</user>
+        <orderID>162640</orderID>
+    </origin>
+    <constraints>
+        <lockList>
+            <lock type="ipAddress">*.*.*.*</lock>
+        </lockList>
+    </constraints>
+    <attributeList>
+        <attribute>
+            <name>Billed Customer</name>
+            <valueList>
+                <value>Indian Hills Community Co:</value>
+            </valueList>
+        </attribute>
+        <attribute>
+            <name>End Customer</name>
+            <valueList>
+                <value>Indian Hills Community Co:</value>
+            </valueList>
+        </attribute>
+        <attribute>
+            <name>Environment Type</name>
+            <valueList>
+                <value>Named User</value>
+            </valueList>
+        </attribute>
+        <attribute>
+            <name>License Group</name>
+            <valueList>
+                <value>Visual-COBOL-Visual-Studio-Named-User</value>
+            </valueList>
+        </attribute>
+        <attribute>
+            <name>License Type</name>
+            <valueList>
+                <value>Named User</value>
+            </valueList>
+        </attribute>
+        <attribute>
+            <name>Ordered Product</name>
+            <valueList>
+                <value>Rocket Micro Focus COBOL Academic Program Subscription License</value>
+            </valueList>
+        </attribute>
+        <attribute>
+            <name>Product Code</name>
+            <valueList>
+                <value>SKU = AMC-MCCL-LT-100 | Version = 10.0.0 | UOM = Named User</value>
+            </valueList>
+        </attribute>
+        <attribute>
+            <name>Serial Number</name>
+            <valueList>
+                <value>670000120987</value>
+            </valueList>
+        </attribute>
+    </attributeList>
+    <description> SolarNativeChecker</description>
+    <signature>EnnS5DNpmG/D7BLZLTARBy3TWNfmOObqkQT7qAws1yFGuowM+f0LrNy/YbAoDjw1LbaEqanVkIWQ1h9p34jOXiAknmZjtlcsgWQVANzv1QE97lB8h7UR1TuKvLzYRi7KPr0ajbbI+j9QmJF6SrHpjhwhNQai2N0RSeLxRJ7PE6Qummj9yoSmjT82oeuCa652THI+h0qkfK8ETBi0trHtRDFegE5Fqt5q3K+qRdLZ9I4iK9/DY6PQsOaMTQOYtcCnBpHh510APDLtiKDpsnRL0qs16JmyUp2W6vRpApMQxTA7xHd9YG1CA0h4eYTRWceasdUD8Ygmknyc3KqNPbf9Ng==</signature>
+</APLicense>
+<APLicense>
+    <licenseVersion>1.0</licenseVersion>
+    <licenseID>3e739b4a-cc27-46ed-8197-a61af2f85de0</licenseID>
+    <keyID>26e54ea1e6a5e48f3b83a9ca2531fc62fe8a4d61~f211abdfd4a9ef7f3e3143fe540cff378d8fd116</keyID>
+    <productInfo>p5WASNQHP8H4u2Yq10VyDm+EtDahOM5BckO7CNrzr3QgJzPK36KPnh0tw5vwHCZl</productInfo>
+    <ltu>44</ltu>
+    <creation>03/09/2025T12:12:46+0000</creation>
+    <activation>03/09/2025T12:12:46+0000</activation>
+    <expiration type="date">11/09/2026T00:00:00+0000</expiration>
+    <capacity uom="Named User">44</capacity>
+    <validity>temporary</validity>
+    <origin>
+        <system>Rocket Software APSC</system>
+        <user>Rocket Software Inc.</user>
+        <orderID>162640</orderID>
+    </origin>
+    <constraints>
+        <lockList>
+            <lock type="ipAddress">*.*.*.*</lock>
+        </lockList>
+    </constraints>
+    <attributeList>
+        <attribute>
+            <name>Billed Customer</name>
+            <valueList>
+                <value>Indian Hills Community Co:</value>
+            </valueList>
+        </attribute>
+        <attribute>
+            <name>End Customer</name>
+            <valueList>
+                <value>Indian Hills Community Co:</value>
+            </valueList>
+        </attribute>
+        <attribute>
+            <name>Environment Type</name>
+            <valueList>
+                <value>Named User</value>
+            </valueList>
+        </attribute>
+        <attribute>
+            <name>License Group</name>
+            <valueList>
+                <value>Visual-COBOL-Visual-Studio-Named-User</value>
+            </valueList>
+        </attribute>
+        <attribute>
+            <name>License Type</name>
+            <valueList>
+                <value>Named User</value>
+            </valueList>
+        </attribute>
+        <attribute>
+            <name>Ordered Product</name>
+            <valueList>
+                <value>Rocket Micro Focus COBOL Academic Program Subscription License</value>
+            </valueList>
+        </attribute>
+        <attribute>
+            <name>Product Code</name>
+            <valueList>
+                <value>SKU = AMC-MCCL-LT-100 | Version = 10.0.0 | UOM = Named User</value>
+            </valueList>
+        </attribute>
+        <attribute>
+            <name>Serial Number</name>
+            <valueList>
+                <value>670000120987</value>
+            </valueList>
+        </attribute>
+    </attributeList>
+    <description> SolarNativeRuntime</description>
+    <signature>EbxO5hXQVnSbyZMYXuFueAjKhsweVJbuPdFGGJLECxcs5pQmbb/3Q19d6/iIsUeNHgOoN/+idior/G1PCqYY1RBhg5a0IHikTb1JSLogwGVeeFHC7drImW6Ms9kI/fHOMwMZU0JyCoPOymBpWchVcoOT3w6H0VQL6XviZjXSmqCo7MGH/V0MwhA1qjrUIGh1Rgp0PSQl5MkBe4j4rq9IpbwouEC9BHrXicctSkl7M0+EIHF9u9hRYw7OCeZKVl/2BR4/7OuYZD0D0JkfUp6VPDsm8w0pewDjv7b6uX88YHnOP2gsoqzylEzZhId+moRiXbvX9Ow2kgY2hSV9kVLqag==</signature>
+</APLicense>
+<APLicense>
+    <licenseVersion>1.0</licenseVersion>
+    <licenseID>dc2f9b4a-b593-44af-9e19-287ada302e12</licenseID>
+    <keyID>26e54ea1e6a5e48f3b83a9ca2531fc62fe8a4d61~f211abdfd4a9ef7f3e3143fe540cff378d8fd116</keyID>
+    <productInfo>40tAyMX/D6uOb0zfIi/eRa3bdQAeDSoymqJDG1ritJx5zKVlegzNPP4bihxsI1jZ</productInfo>
+    <ltu>44</ltu>
+    <creation>03/09/2025T12:12:46+0000</creation>
+    <activation>03/09/2025T12:12:46+0000</activation>
+    <expiration type="date">11/09/2026T00:00:00+0000</expiration>
+    <capacity uom="Named User">44</capacity>
+    <validity>temporary</validity>
+    <origin>
+        <system>Rocket Software APSC</system>
+        <user>Rocket Software Inc.</user>
+        <orderID>162640</orderID>
+    </origin>
+    <constraints>
+        <lockList>
+            <lock type="ipAddress">*.*.*.*</lock>
+        </lockList>
+    </constraints>
+    <attributeList>
+        <attribute>
+            <name>Billed Customer</name>
+            <valueList>
+                <value>Indian Hills Community Co:</value>
+            </valueList>
+        </attribute>
+        <attribute>
+            <name>End Customer</name>
+            <valueList>
+                <value>Indian Hills Community Co:</value>
+            </valueList>
+        </attribute>
+        <attribute>
+            <name>Environment Type</name>
+            <valueList>
+                <value>Named User</value>
+            </valueList>
+        </attribute>
+        <attribute>
+            <name>License Group</name>
+            <valueList>
+                <value>Visual-COBOL-Visual-Studio-Named-User</value>
+            </valueList>
+        </attribute>
+        <attribute>
+            <name>License Type</name>
+            <valueList>
+                <value>Named User</value>
+            </valueList>
+        </attribute>
+        <attribute>
+            <name>Ordered Product</name>
+            <valueList>
+                <value>Rocket Micro Focus COBOL Academic Program Subscription License</value>
+            </valueList>
+        </attribute>
+        <attribute>
+            <name>Product Code</name>
+            <valueList>
+                <value>SKU = AMC-MCCL-LT-100 | Version = 10.0.0 | UOM = Named User</value>
+            </valueList>
+        </attribute>
+        <attribute>
+            <name>Serial Number</name>
+            <valueList>
+                <value>670000120987</value>
+            </valueList>
+        </attribute>
+    </attributeList>
+    <description> SolarVisualStudio2010</description>
+    <signature>oUFYPKbaN5SHEtgVEGZXl5oy4sGEHEVR0UTI2oUSA/ssC+7kRKsX91tD4zvOQ0aAZ5KZvKI/hhKDj0FyNTf1M/OiD218kovNXw8jE556Kt8x0Gs49PMLMjnrL673FAiRp6AJWIoBKCag9MOCzbXeLReH2jvLzI++29BUq/8xwnaHX0y2lpPN3kWJUymFUnMGw7wX7EqNKvtc/BSGS9cKxXhbMpvgzYiQzbPrB5E3PMGdDDUA9OzFG67Z/xPQs0IRdNc1NLzGAbbAUjVWChtoUGTCz7mlEKv26bA9ooZU37+nAFKH4VLHwF9zxtARZnteu3NNY81BIzbSRXC2CpV6Cw==</signature>
+</APLicense>
+</LicenseList>

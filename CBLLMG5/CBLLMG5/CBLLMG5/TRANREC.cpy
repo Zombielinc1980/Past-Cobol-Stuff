@@ -1,0 +1,11 @@
+       01	TRAN-REC.
+		     05	TRAN-STUD-ID		PIC X(6).
+		     05	TRAN-COURSE-NO		PIC X(8).
+		     05	TRAN-COURSE-NAME	PIC X(30).
+		     05	TRAN-COURSE-CREDITS	PIC 9.  	
+		     05 TRAN-COURSE-GPA		PIC 9V99.
+		     05	TRAN-TERM			PIC XX.
+		     05	TRAN-YEAR			PIC 9(4).
+		     05	TRAN-LNAME			PIC X(20).
+		     05	TRAN-FNAME		    PIC X(20).
+		     05	TRAN-INIT			PIC X.

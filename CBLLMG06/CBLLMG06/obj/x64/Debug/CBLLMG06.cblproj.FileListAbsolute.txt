@@ -1,0 +1,4 @@
+C:\Users\tinke\OneDrive\Desktop\COBOL\CBLLMG06\CBLLMG06\bin\x64\Debug\CBLLMG06.idy
+C:\Users\tinke\OneDrive\Desktop\COBOL\CBLLMG06\CBLLMG06\obj\x64\Debug\CBLLMG06.idy
+C:\Users\tinke\OneDrive\Desktop\COBOL\CBLLMG06\CBLLMG06\bin\x64\Debug\CBLLMG06.int
+C:\Users\tinke\OneDrive\Desktop\COBOL\CBLLMG06\CBLLMG06\obj\x64\Debug\CBLLMG06.int

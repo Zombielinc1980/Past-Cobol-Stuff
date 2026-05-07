@@ -1,0 +1,4 @@
+C:\Users\tinke\OneDrive\Desktop\COBOL\CBLHDON\CBLHDON\bin\x64\Debug\CBLHDON.idy
+C:\Users\tinke\OneDrive\Desktop\COBOL\CBLHDON\CBLHDON\obj\x64\Debug\CBLHDON.idy
+C:\Users\tinke\OneDrive\Desktop\COBOL\CBLHDON\CBLHDON\bin\x64\Debug\CBLHDON.int
+C:\Users\tinke\OneDrive\Desktop\COBOL\CBLHDON\CBLHDON\obj\x64\Debug\CBLHDON.int

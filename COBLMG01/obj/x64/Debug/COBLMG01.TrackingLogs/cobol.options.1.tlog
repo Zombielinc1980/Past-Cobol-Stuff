@@ -1,0 +1,4 @@
+^C:\USERS\TINKE\ONEDRIVE\DESKTOP\COBOL\COBLMG01\COBLMG01.CBL
+MFCBT_Directives=int"C:obj\x64\Debug\COBLMG01.int" P64 anim cobidy"obj\x64\Debug\" sourcetabstop"4" noquery warnings"1" max-error"100" RDFPATH"obj\x64\Debug\" noobj"C:obj\x64\Debug\COBLMG01.int" . MFCBT_CopyPaths=
+^C:\USERS\TINKE\ONEDRIVE\DESKTOP\COBOL\COBLMG01\GETFILES.CBL
+MFCBT_Directives=int"C:obj\x64\Debug\GETFILES.int" P64 anim cobidy"obj\x64\Debug\" sourcetabstop"4" noquery warnings"1" max-error"100" RDFPATH"obj\x64\Debug\" noobj"C:obj\x64\Debug\GETFILES.int" . MFCBT_CopyPaths=

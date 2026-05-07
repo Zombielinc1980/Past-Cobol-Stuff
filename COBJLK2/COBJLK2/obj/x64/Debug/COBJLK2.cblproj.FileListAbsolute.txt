@@ -1,0 +1,4 @@
+C:\Users\tinke\OneDrive\Desktop\COBOL\COBJLK2\COBJLK2\bin\x64\Debug\COBJLK2.idy
+C:\Users\tinke\OneDrive\Desktop\COBOL\COBJLK2\COBJLK2\obj\x64\Debug\COBJLK2.idy
+C:\Users\tinke\OneDrive\Desktop\COBOL\COBJLK2\COBJLK2\bin\x64\Debug\COBJLK2.int
+C:\Users\tinke\OneDrive\Desktop\COBOL\COBJLK2\COBJLK2\obj\x64\Debug\COBJLK2.int

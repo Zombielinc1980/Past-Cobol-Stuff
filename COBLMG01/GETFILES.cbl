@@ -1,0 +1,27 @@
+       IDENTIFICATION DIVISION.
+       PROGRAM-ID. GETFILES.
+       AUTHOR. LINCOLN GILBERT.
+       DATE-WRITTEN. 3/18/2026.
+       DATE-COMPILED.
+       
+       DATA DIVISION.
+       LINKAGE SECTION.
+       01  INPUT-FILE         PIC X(50).
+       01  OUTPUT-FILE1       PIC X(50).
+       01  OUTPUT-FILE2       PIC X(50).
+
+       PROCEDURE DIVISION USING INPUT-FILE
+                                OUTPUT-FILE1
+                                OUTPUT-FILE2.
+
+       1000-DETAIL-ROUT.
+           DISPLAY "ENTER THE INPUT FILE PATH NAME:"
+           ACCEPT INPUT-FILE.
+
+           DISPLAY "ENTER THE FIRST OUTPUT FILE PATH NAME:"
+           ACCEPT OUTPUT-FILE1.
+
+           DISPLAY "ENTER THE SECOND OUTPUT FILE PATH NAME:"
+           ACCEPT OUTPUT-FILE2.
+
+           GOBACK.

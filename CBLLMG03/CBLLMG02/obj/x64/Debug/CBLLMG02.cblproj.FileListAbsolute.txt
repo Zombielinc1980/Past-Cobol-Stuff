@@ -1,0 +1,4 @@
+C:\Users\tinke\source\repos\CBLLMG02\CBLLMG02\bin\x64\Debug\CBLLMG02.idy
+C:\Users\tinke\source\repos\CBLLMG02\CBLLMG02\obj\x64\Debug\CBLLMG02.idy
+C:\Users\tinke\source\repos\CBLLMG02\CBLLMG02\bin\x64\Debug\CBLLMG02.int
+C:\Users\tinke\source\repos\CBLLMG02\CBLLMG02\obj\x64\Debug\CBLLMG02.int

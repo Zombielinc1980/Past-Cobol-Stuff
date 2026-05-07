@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tinke\\OneDrive\\Desktop\\COBOL\\CBLHDON\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ED5508A4-6292-493A-8735-31F5178BC381}|CBLHDON\\CBLHDON.cblproj|c:\\users\\tinke\\onedrive\\desktop\\cobol\\cblhdon\\cblhdon\\cblhdon.cbl||{8B32D3C3-DE93-4189-A718-190E63FEED23}",
+      "RelativeMoniker": "D:0:0:{ED5508A4-6292-493A-8735-31F5178BC381}|CBLHDON\\CBLHDON.cblproj|solutionrelative:cblhdon\\cblhdon.cbl||{8B32D3C3-DE93-4189-A718-190E63FEED23}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CBLHDON.cbl",
+              "DocumentMoniker": "C:\\Users\\tinke\\OneDrive\\Desktop\\COBOL\\CBLHDON\\CBLHDON\\CBLHDON.cbl",
+              "RelativeDocumentMoniker": "CBLHDON\\CBLHDON.cbl",
+              "ToolTip": "C:\\Users\\tinke\\OneDrive\\Desktop\\COBOL\\CBLHDON\\CBLHDON\\CBLHDON.cbl",
+              "RelativeToolTip": "CBLHDON\\CBLHDON.cbl",
+              "ViewState": "AgIAAAABAAAAAAAAAAAQwAUAAABDAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD2SURBVDhPtZQxbsJAFESHVEgp0rlIuUf5bY5Aa9HSp07FEeg5Aq1PwhVSoCCkEHsnxbKLGa9tkjhPGmm1Ozv\u002B6y99YEpIzgDAzKhnOaqqmuleFjPj57keVFmWvOfDD7rxV1Jg7YnaEyRAttdBzjk452Bmg5V2KmxINBd7WAcVRZFCY7DeTZgZD8evu/RxCuoL7FQYeXo7ZuU94L26r/QG/pZOU8YY86XAxhONZ3ra\u002B\u002BvjjdTXR6vCoEi8qAHqU1Kg/ux4UQPUp/xfU/Rpz\u002BvTjfarOfarecentAKDxhjzpfG12e70bJDl4iU7zn40D5Vc4ORNmZxvEjUA\u002BrAiy3YAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-04-23T19:03:11.037Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

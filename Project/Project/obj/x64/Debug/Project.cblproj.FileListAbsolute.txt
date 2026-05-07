@@ -1,0 +1,4 @@
+C:\Users\tinke\OneDrive\Desktop\COBOL\Project\Project\bin\x64\Debug\Program1.idy
+C:\Users\tinke\OneDrive\Desktop\COBOL\Project\Project\bin\x64\Debug\Program1.int
+C:\Users\tinke\OneDrive\Desktop\COBOL\Project\Project\obj\x64\Debug\Program1.idy
+C:\Users\tinke\OneDrive\Desktop\COBOL\Project\Project\obj\x64\Debug\Program1.int

@@ -1,0 +1,8 @@
+C:\Users\tinke\OneDrive\Desktop\COBOL\COBLMG01\bin\x64\Debug\COBLMG01.idy
+C:\Users\tinke\OneDrive\Desktop\COBOL\COBLMG01\obj\x64\Debug\COBLMG01.idy
+C:\Users\tinke\OneDrive\Desktop\COBOL\COBLMG01\bin\x64\Debug\GETFILES.idy
+C:\Users\tinke\OneDrive\Desktop\COBOL\COBLMG01\obj\x64\Debug\GETFILES.idy
+C:\Users\tinke\OneDrive\Desktop\COBOL\COBLMG01\bin\x64\Debug\COBLMG01.int
+C:\Users\tinke\OneDrive\Desktop\COBOL\COBLMG01\bin\x64\Debug\GETFILES.int
+C:\Users\tinke\OneDrive\Desktop\COBOL\COBLMG01\obj\x64\Debug\COBLMG01.int
+C:\Users\tinke\OneDrive\Desktop\COBOL\COBLMG01\obj\x64\Debug\GETFILES.int
